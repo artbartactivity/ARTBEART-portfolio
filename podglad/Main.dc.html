@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>ARTBEART — portfolio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0E0E}
+html{scroll-behavior:smooth}
+a{color:#F4F1EA;text-decoration:none}a:hover{color:#D7FF3A}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes rise{from{transform:translateY(110%)}to{transform:none}}
+@keyframes fade{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes wob{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes bob{50%{transform:translate(6px,-6px)}}
+@keyframes blink{50%{opacity:.25}}
+.ln{display:block;overflow:hidden}.ln>span{display:block;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.fd{animation:fade 1s .8s ease both}
+.card .zoom{transition:transform .5s cubic-bezier(.2,.8,.2,1),border-radius .5s}
+.card:hover .zoom{transform:scale(.97) rotate(-1deg);border-radius:40px}
+.card .arr{transition:transform .3s}.card:hover .arr{transform:translateX(8px) rotate(-45deg)}
+.row{transition:padding .35s}.row:hover{padding-left:24px!important}
+.tool{transition:background .3s,color .3s,transform .3s}.tool:hover{transform:translateY(-6px);border-color:transparent!important;background:#1C1C1C!important}
+.btn{transition:transform .25s}.btn:hover{transform:scale(1.06)}
+@media (max-width:760px){.badge{position:relative!important;top:auto!important;right:auto!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="background: #0E0E0E; color: #F4F1EA; font-family: Inter, system-ui, sans-serif; min-height: 100vh; overflow-x: clip">
+
+<div style="position: sticky; top: 0; z-index: 50; background: rgba(14,14,14,.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(244,241,234,.08)">
+<header style="max-width: 1360px; margin: 0 auto; padding: 18px 40px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<a href="#top" style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 22px; letter-spacing: -0.02em">ARTBEART<span style="color: #D7FF3A; animation: blink 1.6s infinite">.</span></a>
+<nav aria-label="Główna" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="#prace">Prace</a>
+<a href="#uslugi">Usługi</a>
+<a href="#kontakt">Kontakt</a>
+</nav>
+<a class="btn" href="#kontakt" style="background: #D7FF3A; color: #0E0E0E; padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: 15px">Zacznijmy projekt</a>
+</header>
+</div>
+
+<section id="top" style="max-width: 1360px; margin: 0 auto; padding: 80px 40px 64px">
+<p style="margin: 0 0 32px; font-size: 15px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #D7FF3A">Web design · E-commerce · Print · Prezentacje</p>
+<h1 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(56px, 11vw, 168px); line-height: 0.95; letter-spacing: -0.04em; text-transform: uppercase"><span class="ln"><span>Design,</span></span><span class="ln"><span style="animation-delay: .12s">który robi</span></span><span class="ln"><span style="animation-delay: .24s; color: #D7FF3A">hałas. <svg width="0.7em" height="0.7em" viewBox="0 0 100 100" aria-hidden="true" style="vertical-align: middle; animation: spin 12s linear infinite"><path fill="currentColor" d="M50 0l9 33 33-9-24 26 24 26-33-9-9 33-9-33-33 9 24-26L8 24l33 9z"></path></svg></span></span></h1>
+<div class="fd" style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: flex-end">
+<p style="margin: 0; max-width: 520px; font-size: 20px; line-height: 1.5; color: #B9B5AC">Projektuję strony www, sklepy online, katalogi i prezentacje dla marek, które nie chcą wyglądać jak wszyscy inni.</p>
+<a href="#prace" style="display: inline-flex; align-items: center; gap: 12px; font-family: Unbounded, sans-serif; font-weight: 500; font-size: 18px; border-bottom: 2px solid #D7FF3A; padding-bottom: 6px">Zobacz prace
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</section>
+
+<div aria-hidden="true" style="background: #D7FF3A; color: #0E0E0E; padding: 22px 0; overflow: hidden; white-space: nowrap; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 32px; text-transform: uppercase; letter-spacing: -0.01em; transform: rotate(-1.5deg); margin: 24px -20px"><div style="display: inline-block; animation: mq 22s linear infinite">Strony www ✶ Sklepy online ✶ Katalogi ✶ Prezentacje ✶ Druk ✶ Strony www ✶ Sklepy online ✶ Katalogi ✶ Prezentacje ✶ Druk ✶ Strony www ✶ Sklepy online ✶ Katalogi ✶ Prezentacje ✶ Druk ✶ Strony www ✶ Sklepy online ✶ Katalogi ✶ Prezentacje ✶ Druk ✶ </div></div>
+
+<section id="prace" style="scroll-margin-top: 90px; max-width: 1360px; margin: 0 auto; padding: 120px 40px 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: flex-end; margin-bottom: 56px">
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(40px, 6vw, 88px); letter-spacing: -0.03em; text-transform: uppercase; line-height: 1">Wybrane<br>prace</h2>
+<p style="margin: 0; font-size: 15px; color: #B9B5AC">01 — 06</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 40px 28px">
+
+<a class="card" href="BenHouse.dc.html" style="display: flex; flex-direction: column; gap: 18px">
+<img class="zoom" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 20px; display: block; min-width: 0; object-fit: cover; object-position: 50% 40.0442%" src="/_blob/81478a3c47dd4c78cef75be4344240e2">
+<div style="display: flex; justify-content: space-between; gap: 16px; align-items: baseline"><span style="font-family: Unbounded, sans-serif; font-weight: 800; font-size: 24px; display: inline-flex; align-items: center; gap: 10px">Ben House<svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span style="font-size: 13px; color: #D7FF3A; text-transform: uppercase; letter-spacing: 0.08em">Strona www</span></div>
+</a>
+
+<a class="card" href="#" style="display: flex; flex-direction: column; gap: 18px">
+<div class="zoom" data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #1C1C1C; border-radius: 20px; display: flex; align-items: center; justify-content: center; color: #77736B; font-size: 14px">Zdjęcie projektu</div>
+<div style="display: flex; justify-content: space-between; gap: 16px; align-items: baseline"><span style="font-family: Unbounded, sans-serif; font-weight: 800; font-size: 24px; display: inline-flex; align-items: center; gap: 10px">[NAZWA PROJEKTU]<svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span style="font-size: 13px; color: #D7FF3A; text-transform: uppercase; letter-spacing: 0.08em">Sklep online</span></div>
+</a>
+
+<a class="card" href="#" style="display: flex; flex-direction: column; gap: 18px">
+<div class="zoom" data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #1C1C1C; border-radius: 20px; display: flex; align-items: center; justify-content: center; color: #77736B; font-size: 14px">Zdjęcie projektu</div>
+<div style="display: flex; justify-content: space-between; gap: 16px; align-items: baseline"><span style="font-family: Unbounded, sans-serif; font-weight: 800; font-size: 24px; display: inline-flex; align-items: center; gap: 10px">[NAZWA PROJEKTU]<svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span style="font-size: 13px; color: #D7FF3A; text-transform: uppercase; letter-spacing: 0.08em">Katalog</span></div>
+</a>
+
+<a class="card" href="#" style="display: flex; flex-direction: column; gap: 18px">
+<div class="zoom" data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #1C1C1C; border-radius: 20px; display: flex; align-items: center; justify-content: center; color: #77736B; font-size: 14px">Zdjęcie projektu</div>
+<div style="display: flex; justify-content: space-between; gap: 16px; align-items: baseline"><span style="font-family: Unbounded, sans-serif; font-weight: 800; font-size: 24px; display: inline-flex; align-items: center; gap: 10px">[NAZWA PROJEKTU]<svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span style="font-size: 13px; color: #D7FF3A; text-transform: uppercase; letter-spacing: 0.08em">Prezentacja</span></div>
+</a>
+
+<a class="card" href="#" style="display: flex; flex-direction: column; gap: 18px">
+<div class="zoom" data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #1C1C1C; border-radius: 20px; display: flex; align-items: center; justify-content: center; color: #77736B; font-size: 14px">Zdjęcie projektu</div>
+<div style="display: flex; justify-content: space-between; gap: 16px; align-items: baseline"><span style="font-family: Unbounded, sans-serif; font-weight: 800; font-size: 24px; display: inline-flex; align-items: center; gap: 10px">[NAZWA PROJEKTU]<svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span style="font-size: 13px; color: #D7FF3A; text-transform: uppercase; letter-spacing: 0.08em">Materiały drukowane</span></div>
+</a>
+
+<a class="card" href="#" style="display: flex; flex-direction: column; gap: 18px">
+<div class="zoom" data-picture-slot="" style="width: 100%; aspect-ratio: 4 / 3; background: #1C1C1C; border-radius: 20px; display: flex; align-items: center; justify-content: center; color: #77736B; font-size: 14px">Zdjęcie projektu</div>
+<div style="display: flex; justify-content: space-between; gap: 16px; align-items: baseline"><span style="font-family: Unbounded, sans-serif; font-weight: 800; font-size: 24px; display: inline-flex; align-items: center; gap: 10px">[NAZWA PROJEKTU]<svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span style="font-size: 13px; color: #D7FF3A; text-transform: uppercase; letter-spacing: 0.08em">Branding</span></div>
+</a>
+
+</div>
+</section>
+
+<section id="uslugi" style="scroll-margin-top: 60px; max-width: 1360px; margin: 0 auto; padding: 120px 40px">
+<h2 style="margin: 0 0 56px; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(40px, 6vw, 88px); letter-spacing: -0.03em; text-transform: uppercase; line-height: 1">Co robię</h2>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #333">
+<div class="row" style="display: flex; flex-wrap: wrap; gap: 16px 40px; padding: 36px 0; border-bottom: 1px solid #333; align-items: baseline"><span style="font-size: 15px; color: #D7FF3A; width: 48px">01</span><h3 style="margin: 0; flex: 1 1 360px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.02em">Strony www</h3><p style="margin: 0; flex: 1 1 360px; font-size: 17px; line-height: 1.55; color: #B9B5AC">Nowoczesne, szybkie strony, które klient sam edytuje bez programisty.</p></div>
+<div class="row" style="display: flex; flex-wrap: wrap; gap: 16px 40px; padding: 36px 0; border-bottom: 1px solid #333; align-items: baseline"><span style="font-size: 15px; color: #D7FF3A; width: 48px">02</span><h3 style="margin: 0; flex: 1 1 360px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.02em">Sklepy online</h3><p style="margin: 0; flex: 1 1 360px; font-size: 17px; line-height: 1.55; color: #B9B5AC">Projekty e-commerce nastawione na to, żeby kupowanie było proste.</p></div>
+<div class="row" style="display: flex; flex-wrap: wrap; gap: 16px 40px; padding: 36px 0; border-bottom: 1px solid #333; align-items: baseline"><span style="font-size: 15px; color: #D7FF3A; width: 48px">03</span><h3 style="margin: 0; flex: 1 1 360px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.02em">Druk i katalogi</h3><p style="margin: 0; flex: 1 1 360px; font-size: 17px; line-height: 1.55; color: #B9B5AC">Katalogi, ulotki i materiały drukowane przygotowane do produkcji.</p></div>
+<div class="row" style="display: flex; flex-wrap: wrap; gap: 16px 40px; padding: 36px 0; border-bottom: 1px solid #333; align-items: baseline"><span style="font-size: 15px; color: #D7FF3A; width: 48px">04</span><h3 style="margin: 0; flex: 1 1 360px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.02em">Prezentacje</h3><p style="margin: 0; flex: 1 1 360px; font-size: 17px; line-height: 1.55; color: #B9B5AC">Prezentacje firmowe i sprzedażowe, które da się oglądać bez ziewania.</p></div>
+</div>
+</section>
+
+<section id="narzedzia" style="position: relative; overflow: hidden; background-color: #161616; background-image: radial-gradient(rgba(244,241,234,.09) 1.5px, transparent 1.5px); background-size: 28px 28px; border-top: 1px solid #262626">
+<svg aria-hidden="true" viewBox="0 0 100 100" style="position: absolute; width: 720px; height: 720px; right: -220px; top: -200px; color: #D7FF3A; opacity: .07; animation: spin 60s linear infinite"><path fill="currentColor" d="M50 0l9 33 33-9-24 26 24 26-33-9-9 33-9-33-33 9 24-26L8 24l33 9z"></path></svg>
+<div style="position: relative; max-width: 1360px; margin: 0 auto; padding: 120px 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: flex-end; margin-bottom: 48px">
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(32px, 4vw, 56px); letter-spacing: -0.03em; text-transform: uppercase; line-height: 1">Narzędzia</h2>
+<p style="margin: 0; max-width: 420px; font-size: 17px; line-height: 1.55; color: #B9B5AC">Programy, w których na co dzień pracuję nad projektami.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 20px">
+<div class="tool" style="background: #0E0E0E; border: 1px solid #2A2A2A; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 180px"><span style="font-size: 14px; color: #D7FF3A">01</span><div><h3 style="margin: 0 0 8px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 22px; letter-spacing: -0.01em">Figma</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #B9B5AC">Projekty stron i interfejsów</p></div></div>
+<div class="tool" style="background: #0E0E0E; border: 1px solid #2A2A2A; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 180px"><span style="font-size: 14px; color: #D7FF3A">02</span><div><h3 style="margin: 0 0 8px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 22px; letter-spacing: -0.01em">Photoshop</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #B9B5AC">Retusz i grafika</p></div></div>
+<div class="tool" style="background: #0E0E0E; border: 1px solid #2A2A2A; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 180px"><span style="font-size: 14px; color: #D7FF3A">03</span><div><h3 style="margin: 0 0 8px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 22px; letter-spacing: -0.01em">Illustrator</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #B9B5AC">Grafika wektorowa i logo</p></div></div>
+<div class="tool" style="background: #0E0E0E; border: 1px solid #2A2A2A; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 180px"><span style="font-size: 14px; color: #D7FF3A">04</span><div><h3 style="margin: 0 0 8px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 22px; letter-spacing: -0.01em">InDesign</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #B9B5AC">Katalogi i skład do druku</p></div></div>
+<div class="tool" style="background: #0E0E0E; border: 1px solid #2A2A2A; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 180px"><span style="font-size: 14px; color: #D7FF3A">05</span><div><h3 style="margin: 0 0 8px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 22px; letter-spacing: -0.01em">Canva</h3><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #B9B5AC">Social media i szybkie formy</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="kontakt" style="scroll-margin-top: 80px; background: #D7FF3A; color: #0E0E0E; position: relative; overflow: hidden">
+<div style="max-width: 1360px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 40px; position: relative">
+<a class="badge" href="mailto:[TWÓJ EMAIL]" aria-label="Napisz do mnie" style="position: absolute; top: 100px; right: 40px; width: 200px; height: 200px; display: flex; align-items: center; justify-content: center; color: #0E0E0E">
+<svg viewBox="0 0 200 200" width="200" height="200" aria-hidden="true" style="position: absolute; inset: 0; animation: spin 14s linear infinite"><defs><path id="ring" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"></path></defs><text style="font-family: Unbounded, sans-serif; font-weight: 800; font-size: 17px; letter-spacing: 4px; text-transform: uppercase" fill="#0E0E0E"><textPath href="#ring">Napisz do mnie ✶ Napisz do mnie ✶ </textPath></text></svg>
+<span style="width: 84px; height: 84px; border-radius: 50%; background: #0E0E0E; color: #D7FF3A; display: flex; align-items: center; justify-content: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" style="animation: bob 1.4s ease-in-out infinite"><path d="M7 17L17 7M8 7h9v9"></path></svg></span>
+</a>
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(48px, 9vw, 136px); letter-spacing: -0.04em; text-transform: uppercase; line-height: 0.95">Masz<br>projekt<span style="display: inline-block; animation: wob 1.2s ease-in-out infinite">?</span></h2>
+</div>
+</section>
+
+<footer style="max-width: 1360px; margin: 0 auto; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; font-size: 14px; color: #8F8B83">
+<span>© 2026 ARTBEART</span>
+<nav aria-label="Social media" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Behance</a></nav>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#D7FF3A","options":["#D7FF3A","#FF5A36","#7B61FF","#00E0C6"]},"$preview":{"width":1440,"height":4350}}'>
+class Component extends DCLogic {
+renderVals() {
+return { accent: this.props.accent ?? '#D7FF3A' };
+}
+}
+</script>
+</body>
+</html>

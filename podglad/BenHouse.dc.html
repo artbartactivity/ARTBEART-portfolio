@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Ben House — projekt ARTBEART</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0E0E}
+html{scroll-behavior:smooth}
+a{color:#F4F1EA;text-decoration:none}a:hover{color:#D7FF3A}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translate(6px,-6px)}}
+@keyframes blink{50%{opacity:.25}}
+@keyframes fade{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.fd{animation:fade 1s ease both}
+.btn{transition:transform .25s}.btn:hover{transform:scale(1.06)}
+@media (max-width:760px){.badge{position:relative!important;top:auto!important;right:auto!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="background: #0E0E0E; color: #F4F1EA; font-family: Inter, system-ui, sans-serif; min-height: 100vh; overflow-x: clip">
+
+<div style="position: sticky; top: 0; z-index: 50; background: rgba(14,14,14,.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(244,241,234,.08)">
+<header style="max-width: 1360px; margin: 0 auto; padding: 18px 40px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<a href="Main.dc.html" style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 22px; letter-spacing: -0.02em">ARTBEART<span style="color: #D7FF3A; animation: blink 1.6s infinite">.</span></a>
+<nav aria-label="Główna" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="Main.dc.html">Prace</a>
+<a href="Main.dc.html">Usługi</a>
+<a href="#kontakt">Kontakt</a>
+</nav>
+<a class="btn" href="#kontakt" style="background: #D7FF3A; color: #0E0E0E; padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: 15px">Zacznijmy projekt</a>
+</header>
+</div>
+
+<section style="max-width: 1360px; margin: 0 auto; padding: 64px 40px 48px">
+<a href="Main.dc.html" style="display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: #B9B5AC"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Wszystkie prace</a>
+<p style="margin: 48px 0 20px; font-size: 15px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #D7FF3A">Strona www · UI Design</p>
+<h1 class="fd" style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(56px, 10vw, 152px); line-height: 0.92; letter-spacing: -0.04em; text-transform: uppercase">Ben House</h1>
+<p class="fd" style="margin: 32px 0 0; max-width: 640px; font-size: 21px; line-height: 1.5; color: #B9B5AC; animation-delay: .15s">Projekt strony www dla producenta domów modułowych. [JEDNO ZDANIE O CELU PROJEKTU]</p>
+</section>
+
+<div style="max-width: 1360px; margin: 0 auto; padding: 0 40px">
+<img src="/_blob/81478a3c47dd4c78cef75be4344240e2" alt="Ben House — projekt strony www" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 28px; display: block">
+</div>
+
+<section style="max-width: 1360px; margin: 0 auto; padding: 64px 40px 0">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 24px; border-top: 1px solid #333; border-bottom: 1px solid #333; padding: 36px 0">
+<div><p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #8F8B83">Klient</p><p style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 500; font-size: 20px">Ben House</p></div>
+<div><p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #8F8B83">Branża</p><p style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 500; font-size: 20px">Domy modułowe</p></div>
+<div><p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #8F8B83">Zakres</p><p style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 500; font-size: 20px">UI Design, Figma</p></div>
+<div><p style="margin: 0 0 8px; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #8F8B83">Rok</p><p style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 500; font-size: 20px">[ROK]</p></div>
+</div>
+</section>
+
+<section style="max-width: 1360px; margin: 0 auto; padding: 96px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 64px">
+<div>
+<h2 style="margin: 0 0 24px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.02em; text-transform: uppercase"><span style="color: #D7FF3A">01</span> Wyzwanie</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #B9B5AC">[Opisz w 2–3 zdaniach, z jakim problemem przyszedł klient i czego potrzebował.]</p>
+</div>
+<div>
+<h2 style="margin: 0 0 24px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.02em; text-transform: uppercase"><span style="color: #D7FF3A">02</span> Rozwiązanie</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #B9B5AC">[Opisz w 2–3 zdaniach, co zaprojektowałeś i dlaczego właśnie tak.]</p>
+</div>
+</section>
+
+<section style="max-width: 1360px; margin: 0 auto; padding: 0 40px 96px; display: flex; flex-direction: column; gap: 28px">
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 9; background: #1C1C1C; border-radius: 28px; display: flex; align-items: center; justify-content: center; color: #77736B; font-size: 14px">Ekran desktop</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 28px">
+<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 5; background: #1C1C1C; border-radius: 28px; display: flex; align-items: center; justify-content: center; color: #77736B; font-size: 14px">Wersja mobilna</div>
+<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 5; background: #1C1C1C; border-radius: 28px; display: flex; align-items: center; justify-content: center; color: #77736B; font-size: 14px">Detal projektu</div>
+</div>
+</section>
+
+<section style="max-width: 1360px; margin: 0 auto; padding: 0 40px 120px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center">
+<a href="https://www.behance.net/gallery/240525965/Ben-House-Modular-House-Manufacturer-Figma-UI-Design" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 17px; border-bottom: 2px solid #D7FF3A; padding-bottom: 6px">Zobacz pełną prezentację na Behance<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+<a href="Main.dc.html" style="display: inline-flex; align-items: center; gap: 14px; font-family: Unbounded, sans-serif; font-weight: 800; font-size: 28px; text-transform: uppercase">Następny projekt<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</section>
+
+<section id="kontakt" style="scroll-margin-top: 80px; background: #D7FF3A; color: #0E0E0E; position: relative; overflow: hidden">
+<div style="max-width: 1360px; margin: 0 auto; padding: 120px 40px; display: flex; flex-direction: column; gap: 40px; position: relative">
+<a class="badge" href="mailto:[TWÓJ EMAIL]" aria-label="Napisz do mnie" style="position: absolute; top: 100px; right: 40px; width: 200px; height: 200px; display: flex; align-items: center; justify-content: center; color: #0E0E0E">
+<svg viewBox="0 0 200 200" width="200" height="200" aria-hidden="true" style="position: absolute; inset: 0; animation: spin 14s linear infinite"><defs><path id="ring2" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text style="font-family: Unbounded, sans-serif; font-weight: 800; font-size: 17px; letter-spacing: 4px; text-transform: uppercase" fill="#0E0E0E"><textPath href="#ring2">Napisz do mnie ✶ Napisz do mnie ✶ </textPath></text></svg>
+<span style="width: 84px; height: 84px; border-radius: 50%; background: #0E0E0E; color: #D7FF3A; display: flex; align-items: center; justify-content: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" style="animation: bob 1.4s ease-in-out infinite"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+</a>
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(48px, 9vw, 136px); letter-spacing: -0.04em; text-transform: uppercase; line-height: 0.95">Podoba<br>Ci się?</h2>
+</div>
+</section>
+
+<footer style="max-width: 1360px; margin: 0 auto; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; font-size: 14px; color: #8F8B83">
+<span>© 2026 ARTBEART</span>
+<nav aria-label="Social media" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Behance</a></nav>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#D7FF3A","options":["#D7FF3A","#FF5A36","#7B61FF","#00E0C6"]},"$preview":{"width":1440,"height":4300}}'>
+class Component extends DCLogic {
+renderVals() {
+return { accent: this.props.accent ?? '#D7FF3A' };
+}
+}
+</script>
+</body>
+</html>
